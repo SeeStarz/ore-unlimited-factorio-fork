@@ -17,7 +17,7 @@ for i, name in ipairs(oreNames) do
 	}
 	unlimitedOre.infinite = true
 	unlimitedOre.infinite_depletion_amount = 0
-  if unlimitedOre.minimum == 0 then
+  if unlimitedOre.minimum == 0 or unlimitedOre.minimum == nil then
     unlimitedOre.minimum = 1
   end
 	unlimitedOre.autoplace = nil
